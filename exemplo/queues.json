@@ -1,0 +1,40 @@
+{
+  "queues": [
+    {
+      "name": "Billing",
+      "arrivals_per_hour": 42,
+      "agents": 6,
+      "avg_handle_min": 9,
+      "abandon_pct": 12,
+      "avg_wait_min": 14,
+      "reopen_pct": 8
+    },
+    {
+      "name": "Technical",
+      "arrivals_per_hour": 25,
+      "agents": 8,
+      "avg_handle_min": 15,
+      "abandon_pct": 6,
+      "avg_wait_min": 9,
+      "reopen_pct": 14
+    },
+    {
+      "name": "Sales",
+      "arrivals_per_hour": 60,
+      "agents": 10,
+      "avg_handle_min": 6,
+      "abandon_pct": 4,
+      "avg_wait_min": 3,
+      "reopen_pct": 2
+    },
+    {
+      "name": "Retention",
+      "arrivals_per_hour": 12,
+      "agents": 3,
+      "avg_handle_min": 18,
+      "abandon_pct": 18,
+      "avg_wait_min": 21,
+      "reopen_pct": 10
+    }
+  ]
+}
